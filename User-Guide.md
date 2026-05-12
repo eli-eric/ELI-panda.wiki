@@ -11,12 +11,21 @@ This is the entry point for end-user documentation of the ELI PANDA maintenance 
 | Module | Status | Documentation |
 |---|---|---|
 | System Hierarchy | 📝 Documented | [systemHierarchy/](User-Guide-System-Hierarchy) |
-| Systems Relations | 🚧 Planned | — |
-| Systems Moving | 🚧 Planned | — |
-| Catalogue | 🚧 Planned | — |
+| Systems Overview | 📝 Documented | [systems/](User-Guide-Systems) |
+| Systems Relations | 📝 Documented | [systemsRelations/](User-Guide-Systems-Relations) |
+| Systems Moving | 📝 Documented | [systemsMoving/](User-Guide-Systems-Moving) |
+| Systems Multi-Move | 📝 Documented | [systemsMultiMove/](User-Guide-Systems-Multi-Move) |
+| System Type Edit | 📝 Documented | [systemTypeEdit/](User-Guide-System-Type-Edit) |
+| Catalogue | 📝 Documented | [catalogue/](User-Guide-Catalogue) |
 | Items | 🚧 Planned | — |
-| Orders | 🚧 Planned | — |
-| Room Cards | 🚧 Planned | — |
+| Orders | 📝 Documented | [orders/](User-Guide-Orders) |
+| Services | 📝 Documented | [services/](User-Guide-Services) |
+| Room Cards | 📝 Documented | [roomCards/](User-Guide-Room-Cards) |
+| Codebooks | 📝 Documented | [codebooks/](User-Guide-Codebooks) |
+| Control Systems | 📝 Documented | [controlSystems/](User-Guide-Control-Systems) |
+| Zones | 📝 Documented | [zones/](User-Guide-Zones) |
+| Publications, Researchers & Grants | 📝 Documented | [publications/](User-Guide-Publications) |
+| Administration — Users & Roles | 📝 Documented | [administration/](User-Guide-Administration) |
 | User Settings | 🚧 Planned | — |
 
 **Status legend:**
