@@ -1,0 +1,88 @@
+# CONTEXT — Domain glossary
+
+Cross-cutting domain vocabulary for ELI PANDA. Authoritative definitions live in the per-feature pages under [`docs/technical/`](Technical-Documentation); this file is a lightweight index so reviewers, AI agents, and new contributors can pick the right name without bouncing between pages.
+
+When you sharpen a term during a design conversation, update both this file and the relevant per-feature page. Vocabulary drift across docs is the most common cause of repeat-suggested refactors.
+
+## How to use this file
+
+- **Pick names from here first** when proposing modules, hooks, or table columns.
+- **Add an entry** the moment a design conversation names a concept that isn't already here. Keep entries short (one or two lines + a link to the page that owns the long definition).
+- **Don't duplicate** the long-form definition. The per-feature page is the source of truth.
+
+## Terms
+
+> Each entry: short gloss → page that owns the full definition.
+
+### Cross-cutting
+
+- **Feature module** — a folder under `src/modules/<feature>/` containing `*.cont.tsx` + `*.comp.tsx` + hooks/queries/store/types. See [`app-architecture.md`](Technical-Documentation-App-architecture#module-organization).
+- **Container / Component split** — `.cont.tsx` wires data, mutations, navigation; `.comp.tsx` is pure presentation. See [`app-architecture.md`](Technical-Documentation-App-architecture#module-organization).
+- **PANDA API gateway** — external REST surface reached via `queryFetcher` / `queryMutate` against `PANDA_API_GW_URL`. See [`app-architecture.md`](Technical-Documentation-App-architecture#data-layer).
+- **In-process GraphQL** — `/api/graphql` (Apollo + `@neo4j/graphql`); JWT-gated; schema in `src/server/apollo/schema.graphql`. See [`app-architecture.md`](Technical-Documentation-App-architecture#data-layer).
+- **Dynamic modal system** — `useDynamicModalStore` + `DynamicModalProvider`; current modal surface. See [`app-architecture.md`](Technical-Documentation-App-architecture#app-shell).
+- **Legacy modal system** — `ModalProvider` + `useModalStore` / `useModalFormStateStore` / `useModalGlobalStore`. Being retired.
+- **Form Wizard V3** — multi-step RHF wizard in `src/modules/shared/form/wizardV3`. See the `wizard` skill.
+- **`@authorization` directive** — per-entity JWT-gated rule in the GraphQL schema. See [`permissions-model.md`](Technical-Documentation-Permissions-model).
+- **JWT role** — string entry in `session.user.roles` (e.g. `systems-view`, `systems-edit`, `admin`). See [`permissions-model.md`](Technical-Documentation-Permissions-model).
+- **Codebook** — generic admin-managed reference list (`CODEBOOK` enum). See [`codebooks.md`](Technical-Documentation-Codebooks).
+
+### Systems family
+
+- **System** — facility item with hierarchy and relations. See [`systems-family/systems-overview.md`](Technical-Documentation-Systems-family-Systems-overview).
+- **System hierarchy** — parent/child tree of systems. See [`systems-family/system-hierarchy.md`](Technical-Documentation-Systems-family-System-hierarchy).
+- **System item** — leaf attached to a system. See [`systems-family/system-item.md`](Technical-Documentation-Systems-family-System-item).
+- **System type** — schema/template that drives a system's editable fields. See [`systems-family/system-type-edit.md`](Technical-Documentation-Systems-family-System-type-edit).
+- **Moving flow / Multi-move** — bulk re-parenting of systems. See [`systems-family/moving.md`](Technical-Documentation-Systems-family-Moving).
+- **Relations / Spares** — non-hierarchical links between systems. See [`systems-family/relations-and-spares.md`](Technical-Documentation-Systems-family-Relations-and-spares).
+
+### Catalogue & items
+
+- **Catalogue category** — node in the category hierarchy.
+- **Catalogue item** — purchasable thing; three-layer property model (category / type / instance). See [`catalogue-and-items.md`](Technical-Documentation-Catalogue-and-items).
+- **Image manager v2** — current image-attachment subsystem.
+
+### Orders
+
+- **Order** — purchase header.
+- **Order line / line item** — single purchasable entry on an order.
+- **Service line** — service variant of an order line. See [`orders-and-order-items.md`](Technical-Documentation-Orders-and-order-items).
+- **Delivery flow** — receive-against-line lifecycle. See [`orders-and-order-items.md`](Technical-Documentation-Orders-and-order-items).
+
+### Services
+
+- **ServiceType** — REST-side catalogue entry.
+- **ServiceItem** — graph-side instance. See [`services.md`](Technical-Documentation-Services).
+
+### Room cards
+
+- **RoomCard** — operational record for a room. See [`room-cards.md`](Technical-Documentation-Room-cards).
+- **Hall / department contact** — responsible person attached to a RoomCard.
+- **Operational state** — audited status field on a RoomCard.
+
+### Control systems
+
+- **System code** — auto-generated identifier produced by the bulk factory. See [`control-systems.md`](Technical-Documentation-Control-systems).
+- **Preview → Create flow** — two-stage creation pipeline for system codes.
+
+### Zones
+
+- **Zone** — graph node with `HAS_SUBZONE` self-reference. See [`zones.md`](Technical-Documentation-Zones).
+
+### Publications
+
+- **Publication / Researcher / Grant** — REST-only entities. See [`publications.md`](Technical-Documentation-Publications).
+- **RIV export** — periodic report-generation flow.
+
+### Administration
+
+- **User** — `User` node with row-level `@authorization`. See [`administration.md`](Technical-Documentation-Administration).
+- **Role** — see *JWT role* above.
+- **Responsible team** — policy-only today; not yet enforced in code.
+
+## See also
+
+- [`docs/technical/README.md`](Technical-Documentation) — per-feature engineering pages (authoritative).
+- [`docs/adr/README.md`](Adr) — architecture decision records.
+- [`CLAUDE.md`](../CLAUDE.md) — coding conventions and canonical patterns.
+- [`.agents/skills/improve-codebase-architecture/SKILL.md`](../.agents/skills/improve-codebase-architecture/SKILL.md) — uses this file as the domain-vocabulary source.

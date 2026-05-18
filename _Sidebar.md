@@ -105,6 +105,14 @@
   - [Systems overview](Technical-Documentation-Systems-family-Systems-overview)
 - [Zones](Technical-Documentation-Zones)
 
+### [CONTEXT.md](CONTEXT.md)
+
+- [CONTEXT](CONTEXT)
+
+### [Adr](Adr)
+
+- [0000 template](Adr-0000-template)
+
 
 ---
 
