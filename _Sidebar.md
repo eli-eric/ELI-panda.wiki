@@ -49,6 +49,7 @@
   - [Deleting service types](User-Guide-Services-Deleting-service-types)
 - [System Hierarchy](User-Guide-System-Hierarchy)
   - [Copying systems](User-Guide-System-Hierarchy-Copying-systems)
+  - [Creating systems](User-Guide-System-Hierarchy-Creating-systems)
   - [Editing system details](User-Guide-System-Hierarchy-Editing-system-details)
   - [Managing physical items](User-Guide-System-Hierarchy-Managing-physical-items)
   - [Managing relationships](User-Guide-System-Hierarchy-Managing-relationships)
