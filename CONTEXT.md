@@ -31,7 +31,7 @@ When you sharpen a term during a design conversation, update both this file and 
 
 - **System** — facility item with hierarchy and relations. See [`systems-family/systems-overview.md`](Technical-Documentation-Systems-family-Systems-overview).
 - **System hierarchy** — parent/child tree of systems. See [`systems-family/system-hierarchy.md`](Technical-Documentation-Systems-family-System-hierarchy).
-- **System item** — leaf attached to a system. See [`systems-family/system-item.md`](Technical-Documentation-Systems-family-System-item).
+- **System item** — leaf attached to a system. The `systemItem` module / `/system/<uid>` page is **deprecated** — detail now lives in the hierarchy explorer (`/systems/hierarchy?leaf=<uid>`). See [`systems-family/system-item.md`](Technical-Documentation-Systems-family-System-item).
 - **System type** — schema/template that drives a system's editable fields. See [`systems-family/system-type-edit.md`](Technical-Documentation-Systems-family-System-type-edit).
 - **Moving flow / Multi-move** — bulk re-parenting of systems. See [`systems-family/moving.md`](Technical-Documentation-Systems-family-Moving).
 - **Relations / Spares** — non-hierarchical links between systems. See [`systems-family/relations-and-spares.md`](Technical-Documentation-Systems-family-Relations-and-spares).

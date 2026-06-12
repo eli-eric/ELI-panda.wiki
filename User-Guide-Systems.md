@@ -49,7 +49,7 @@ The columns shown by default are: **Name**, **System Code**, **System Type**, **
 - [Exporting systems to CSV](User-Guide-Systems-Exporting-csv) — export the currently filtered table to a CSV file.
 - [Opening a system from the overview](User-Guide-Systems-Opening-a-system) — row click navigation, expanding subsystems inline, jumping back to the [System Hierarchy](User-Guide-System-Hierarchy) tree for context.
 
-For working *inside* a system (editing details, managing physical items, relationships, history) — see the [System Hierarchy](User-Guide-System-Hierarchy) module; both the overview and the tree open the same detail page.
+For working *inside* a system (editing details, managing physical items, relationships, history) — see the [System Hierarchy](User-Guide-System-Hierarchy) module; both the overview and the tree open the same detail view inside the hierarchy explorer.
 
 ## Coming soon
 
