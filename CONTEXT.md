@@ -32,6 +32,8 @@ When you sharpen a term during a design conversation, update both this file and 
 
 - **System** — facility item with hierarchy and relations. See [`systems-family/systems-overview.md`](Technical-Documentation-Systems-family-Systems-overview).
 - **System hierarchy** — parent/child tree of systems. See [`systems-family/system-hierarchy.md`](Technical-Documentation-Systems-family-System-hierarchy).
+- **End system** — a system with no subsystems of its own; the API calls these *leaves*. Never shown in the hierarchy tree (which lists only nodes that have children) — they live in the leaves table. See [`systems-family/system-hierarchy.md`](Technical-Documentation-Systems-family-System-hierarchy#direct-end-systems).
+- **Direct end systems** — the end systems hanging *immediately* below a node, as opposed to every end system anywhere beneath it. Surfaced by the *Direct only* checkbox (`?direct=1` → `directOnly=true`). See [`systems-family/system-hierarchy.md`](Technical-Documentation-Systems-family-System-hierarchy#direct-end-systems) and [ADR 0001](Adr-0001-direct-only-param-on-leaves-endpoint).
 - **System item** — leaf attached to a system. The `systemItem` module / `/system/<uid>` page is **deprecated** — detail now lives in the hierarchy explorer (`/systems/hierarchy?leaf=<uid>`). See [`systems-family/system-item.md`](Technical-Documentation-Systems-family-System-item).
 - **System type** — schema/template that drives a system's editable fields. See [`systems-family/system-type-edit.md`](Technical-Documentation-Systems-family-System-type-edit).
 - **Moving flow / Multi-move** — bulk re-parenting of systems. See [`systems-family/moving.md`](Technical-Documentation-Systems-family-Moving).

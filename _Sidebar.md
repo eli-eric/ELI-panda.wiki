@@ -115,6 +115,7 @@
 ### [Adr](Adr)
 
 - [0000 template](Adr-0000-template)
+- [0001 direct only param on leaves endpoint](Adr-0001-direct-only-param-on-leaves-endpoint)
 
 
 ---
