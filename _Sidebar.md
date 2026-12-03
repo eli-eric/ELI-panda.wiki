@@ -10,6 +10,7 @@
   - [Creating users](User-Guide-Administration-Creating-users)
   - [Deleting users](User-Guide-Administration-Deleting-users)
   - [Editing users](User-Guide-Administration-Editing-users)
+  - [Running employees sync](User-Guide-Administration-Running-employees-sync)
 - [Catalogue](User-Guide-Catalogue)
   - [Attaching images and files](User-Guide-Catalogue-Attaching-images-and-files)
   - [Browsing and searching](User-Guide-Catalogue-Browsing-and-searching)
@@ -53,6 +54,7 @@
   - [Deleting systems](User-Guide-System-Hierarchy-Deleting-systems)
   - [Edit permissions](User-Guide-System-Hierarchy-Edit-permissions)
   - [Editing system details](User-Guide-System-Hierarchy-Editing-system-details)
+  - [Folders](User-Guide-System-Hierarchy-Folders)
   - [Managing physical items](User-Guide-System-Hierarchy-Managing-physical-items)
   - [Managing relationships](User-Guide-System-Hierarchy-Managing-relationships)
   - [Managing spare parts](User-Guide-System-Hierarchy-Managing-spare-parts)
@@ -116,6 +118,7 @@
 
 - [0000 template](Adr-0000-template)
 - [0001 direct only param on leaves endpoint](Adr-0001-direct-only-param-on-leaves-endpoint)
+- [0002 system edit soft lock and rest patch](Adr-0002-system-edit-soft-lock-and-rest-patch)
 
 
 ---

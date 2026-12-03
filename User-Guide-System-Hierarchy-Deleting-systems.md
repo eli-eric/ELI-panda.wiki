@@ -8,7 +8,7 @@ Deletion is a soft removal: the systems are flagged as deleted and disappear fro
 
 ## Who can do this
 
-✏️ **Editor / Admin** — requires the `systems-edit` role **and** that you are responsible for the system being deleted (directly, via its responsible team, or via an ancestor). If you aren't, the delete is blocked with a message naming who to contact. See [Understanding edit permissions](User-Guide-System-Hierarchy-Edit-permissions).
+✏️ **Editor / Admin** — requires the `systems-edit` role. If you are not responsible for the system, the delete confirmation also says so (one dialog) and the deletion is marked *Outside responsibility* in history. See [Understanding edit permissions](User-Guide-System-Hierarchy-Edit-permissions).
 
 > 🔮 *Coming soon — Phase 1:* the delete action will be scoped by system level. Editors will be able to delete systems at `KEY_SYSTEMS`, `SUBSYSTEMS_AND_PARTS`, and `TRASH` levels only; deleting systems at `SYSTEM_DOMAIN` or `TECHNOLOGY_UNIT` will be admin-only.
 
@@ -23,7 +23,7 @@ See [Access & Responsibilities](User-Guide-System-Hierarchy#access--responsibili
 
 ## Steps
 
-The action is available in three surfaces — the left **tree**, the **leaves table** (middle panel in table view), and the **Leaves Panel Graph** (middle panel in graph view). The interactions are identical in all three.
+The action is available in three surfaces — the left **tree**, the **leaves table** (middle panel), and the system's **Graph** tab. The interactions are identical in all three. In the graph, the menu item is shown only to users with edit rights.
 
 1. **Right-click the system you want to delete.**
    A context menu opens. **Delete System** is at the bottom, shown in red.
@@ -38,7 +38,7 @@ The action is available in three surfaces — the left **tree**, the **leaves ta
 3. **Confirm with *Continue*** (or back out with *Cancel*).
    On confirm, a toast tracks the operation: *Deleting system…* → *System "&lt;name&gt;" deleted*.
 
-4. **The view refreshes.** The deleted system and its subtree disappear from the tree, table, and graph. If you were viewing the deleted system (or one of its ancestors) in the detail panel, the selection clears so you are not left looking at a removed node.
+4. **The view refreshes.** The deleted system and its subtree disappear from the tree, table, and graph — including any of its subsystems you had expanded in the graph. If you were viewing the deleted system (or one of its ancestors) in the detail panel, the selection clears so you are not left looking at a removed node.
 
 `[VIDEO PLACEHOLDER: 20s — right-click a subsystem in the tree → Delete System → confirm in the Warning dialog → watch the node and its children disappear and the success toast appear]`
 

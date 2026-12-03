@@ -29,7 +29,7 @@ See [Access & Responsibilities](User-Guide-Zones#access--responsibilities) for w
 
 3. **Click *Delete***. A confirmation modal asks: *Are you sure you want to delete this zone?*
 
-   `[SCREENSHOT PLACEHOLDER: Zones row with the action dropdown open showing Edit and Delete entries; the confirmation modal in front asking to confirm the deletion]`
+   ![A zone row with its action dropdown open, showing Edit and Delete](images/user-guide-zones-images-row-actions-menu.png)
 
 4. **Confirm in the modal.** Toast progression:
    - *Deleting…* — request in flight.
