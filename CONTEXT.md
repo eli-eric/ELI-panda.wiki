@@ -27,6 +27,7 @@ When you sharpen a term during a design conversation, update both this file and 
 - **JWT role** — string entry in `session.user.roles` (e.g. `systems-view`, `systems-edit`, `admin`). See [`permissions-model.md`](Technical-Documentation-Permissions-model).
 - **Per-system edit responsibility** — beyond the `systems-edit` role, is-the-user-responsible-for-*this*-system (direct responsible / `responsibleTeam` / ancestor). Backend `GET /system/{uid}/can-edit`. Implemented as a **soft lock**. See [`permissions-model.md`](Technical-Documentation-Permissions-model#per-system-edit-responsibility).
 - **Soft lock** — editing a system you are not responsible for is allowed after a one-time confirmation per system and session (`confirmSystemEdit`); the API flags such changes `outsideResponsibility` in history. See [ADR 0002](Adr-0002-system-edit-soft-lock-and-rest-patch).
+- **Recent visits** — per-user, browser-only (`localStorage`) list of system / order / catalogue item details the user opened; shown in the dashboard *Recently visited* section. See [`app-architecture.md`](Technical-Documentation-App-architecture#integration-points).
 - **Codebook** — generic admin-managed reference list (`CODEBOOK` enum). See [`codebooks.md`](Technical-Documentation-Codebooks).
 
 ### Systems family
