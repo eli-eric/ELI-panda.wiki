@@ -24,6 +24,7 @@ See [Access & Responsibilities](User-Guide-System-Hierarchy#access--responsibili
 |---|---|
 | Tree | Right-click the parent → **Create System** |
 | Leaves table | Right-click a row → **Create subsystem** |
+| System detail | **Actions** menu (⋮ in the header) → **Create subsystem** — only when the system's level allows children |
 | *Graph* tab | Right-click a node → **Create subsystem** |
 | Empty folder | **Create subsystem** button in the empty middle panel — see [Organizing systems into folders](User-Guide-System-Hierarchy-Folders) |
 | [Systems Overview](User-Guide-Systems-Opening-a-system) | **+** next to a row (*Create Subsystem*), or **Add New** in the toolbar for a top-level system |
